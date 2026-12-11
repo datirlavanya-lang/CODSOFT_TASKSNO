@@ -109,14 +109,3 @@ project-folder/
 GitHub: [datirlavanya-lang](https://github.com/datirlavanya-lang)
 
 ***
-
-### What changed
-
-- Converted your plain-text tables into proper Markdown tables so GitHub renders them as tables instead of run-together lines.
-- Added clear `##` and `###` headings, horizontal rules, and numbered run steps.
-- Wrapped every terminal command in its own `bash` code block so it displays as copyable code.
-- Indented the project structure inside a `text` code block so the tree characters align correctly.
-- Kept the local URL as a clickable Markdown link outside the code blocks.
-- Standardized spacing, capitalization, and list punctuation throughout.
-
-One thing to verify: your folder is named `PASSWORD GENERATOR` with a space and capitals. Since the `cd` command uses quotes, it will work, but renaming it to something like `password-generator` is safer for future scripts and URLs.
